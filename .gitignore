@@ -67,3 +67,6 @@ netlify.toml
 .DS_Store
 .vscode/
 about.json
+
+# Deploy repo clone (built site, pushed to main separately)
+tomhutson.co.uk/

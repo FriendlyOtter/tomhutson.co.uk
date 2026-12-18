@@ -30,7 +30,7 @@ const Helmet = ({ theme = {} }) => (
     `}
     render={(data) => {
       const { name, description, profile } = data.contentfulAbout;
-      const title = `${name} | Technical SEO 📈 & Prankster 😇`;
+      const title = `${name} | Head of SEO // Technical SEO 📈`;
 
       return (
         <ReactHelmet htmlAttributes={{ lang: 'en' }}>
